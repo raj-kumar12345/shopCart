@@ -1,0 +1,133 @@
+{
+    "topCategoryData": [
+    {
+      "id": 1,
+      "category": "Hand Bags",
+      "image": "https://i.pinimg.com/1200x/65/61/9b/65619bce0b6a3a3fd0cc849c21caa8d4.jpg"
+    },
+    {
+      "id": 2,
+      "category": "Books",
+      "image": "https://i.pinimg.com/1200x/a0/50/40/a050401a6437cba929b52f0d5eb1438e.jpg"
+    },
+    {
+      "id": 3,
+      "category": "Ear Phones",
+      "image": "https://i.pinimg.com/736x/b8/50/38/b850387889f88cf846de0610a88a4ca7.jpg"
+    },
+    {
+      "id": 4,
+      "category": "Sneakers",
+      "image": "https://i.pinimg.com/1200x/ea/1b/95/ea1b95014800b49f75e2ffce1c42c9cf.jpg"
+    },
+    {
+      "id": 5,
+      "category": "Travels",
+      "image": "https://i.pinimg.com/1200x/7a/70/e3/7a70e3f2fc66492a487ea8fec741fb32.jpg"
+    }
+  ],
+
+
+  "AlltopCategoryData": [
+    { "id": 1, "category": "Hand Bags", "image": "https://images.unsplash.com/photo-1585386959984-a41552231693", "price": 1999 },
+    { "id": 2, "category": "Hand Bags", "image": "https://images.unsplash.com/photo-1593032465171-8a39f1f7c33d", "price": 2499 },
+    { "id": 3, "category": "Hand Bags", "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa", "price": 2999 },
+    { "id": 4, "category": "Hand Bags", "image": "https://images.unsplash.com/photo-1618354691438-25bc04584c23", "price": 1899 },
+    { "id": 5, "category": "Hand Bags", "image": "https://images.unsplash.com/photo-1594223274512-ad4803739b7c", "price": 2799 },
+    { "id": 6, "category": "Hand Bags", "image": "https://images.unsplash.com/photo-1594223274512-ad4803739b7c", "price": 2199 },
+    { "id": 7, "category": "Hand Bags", "image": "https://images.unsplash.com/photo-1566150902887-9679ecc155ba", "price": 2599 },
+    { "id": 8, "category": "Hand Bags", "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3", "price": 3099 },
+    { "id": 9, "category": "Hand Bags", "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519", "price": 1999 },
+    { "id": 10, "category": "Hand Bags", "image": "https://images.unsplash.com/photo-1618354691458-f1a1d7d1c3b9", "price": 2299 },
+    { "id": 11, "category": "Books", "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794", "price": 499 },
+    { "id": 12, "category": "Books", "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f", "price": 799 },
+    { "id": 13, "category": "Books", "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765", "price": 699 },
+    { "id": 14, "category": "Books", "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc", "price": 999 },
+    { "id": 15, "category": "Books", "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d", "price": 599 },
+    { "id": 16, "category": "Books", "image": "https://images.unsplash.com/photo-1473862177706-1bca92e52eaa", "price": 899 },
+    { "id": 17, "category": "Books", "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66", "price": 749 },
+    { "id": 18, "category": "Books", "image": "https://images.unsplash.com/photo-1496104679561-38b3b4d1b1c6", "price": 1099 },
+    { "id": 19, "category": "Books", "image": "https://images.unsplash.com/photo-1516979187457-637abb4f9353", "price": 649 },
+    { "id": 20, "category": "Books", "image": "https://images.unsplash.com/photo-1491841550275-ad7854e35ca6", "price": 899 },
+    { "id": 21, "category": "Ear Phones", "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e", "price": 1999 },
+    { "id": 22, "category": "Ear Phones", "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df", "price": 2499 },
+    { "id": 23, "category": "Ear Phones", "image": "https://images.unsplash.com/photo-1585386959984-a41552231693", "price": 2999 },
+    { "id": 24, "category": "Ear Phones", "image": "https://images.unsplash.com/photo-1606220838315-056192d5e927", "price": 3499 },
+    { "id": 25, "category": "Ear Phones", "image": "https://images.unsplash.com/photo-1618367588408-1904e3fbd6b3", "price": 3999 },
+    { "id": 26, "category": "Ear Phones", "image": "https://images.unsplash.com/photo-1621939514649-280e2ee25f60", "price": 2799 },
+    { "id": 27, "category": "Ear Phones", "image": "https://images.unsplash.com/photo-1606220838315-056192d5e927", "price": 3199 },
+    { "id": 28, "category": "Ear Phones", "image": "https://images.unsplash.com/photo-1605464315542-bda3e2f4e605", "price": 4599 },
+    { "id": 29, "category": "Ear Phones", "image": "https://images.unsplash.com/photo-1618367588408-1904e3fbd6b3", "price": 2299 },
+    { "id": 30, "category": "Ear Phones", "image": "https://images.unsplash.com/photo-1621939514649-280e2ee25f60", "price": 3499 },
+    { "id": 31, "category": "Sneakers", "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff", "price": 4999 },
+    { "id": 32, "category": "Sneakers", "image": "https://images.unsplash.com/photo-1528701800489-20be0c3d8f95", "price": 5499 },
+    { "id": 33, "category": "Sneakers", "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77", "price": 5999 },
+    { "id": 34, "category": "Sneakers", "image": "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f", "price": 6499 },
+    { "id": 35, "category": "Sneakers", "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86", "price": 6999 },
+    { "id": 36, "category": "Sneakers", "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519", "price": 5799 },
+    { "id": 37, "category": "Sneakers", "image": "https://images.unsplash.com/photo-1595341888016-a392ef81b7de", "price": 6299 },
+    { "id": 38, "category": "Sneakers", "image": "https://images.unsplash.com/photo-1603808033192-082d6919d3e1", "price": 7199 },
+    { "id": 39, "category": "Sneakers", "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772", "price": 4899 },
+    { "id": 40, "category": "Sneakers", "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77", "price": 6599 },
+    { "id": 41, "category": "Travels", "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee", "price": 12999 },
+    { "id": 42, "category": "Travels", "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429", "price": 15999 },
+    { "id": 43, "category": "Travels", "image": "https://images.unsplash.com/photo-1500534623283-312aade485b7", "price": 18999 },
+    { "id": 44, "category": "Travels", "image": "https://images.unsplash.com/photo-1500534623283-312aade485b7", "price": 20999 },
+    { "id": 45, "category": "Travels", "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee", "price": 9999 },
+    { "id": 46, "category": "Travels", "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429", "price": 17999 },
+    { "id": 47, "category": "Travels", "image": "https://images.unsplash.com/photo-1500534623283-312aade485b7", "price": 14999 },
+    { "id": 48, "category": "Travels", "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee", "price": 21999 },
+    { "id": 49, "category": "Travels", "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429", "price": 18999 },
+    { "id": 50, "category": "Travels", "image": "https://images.unsplash.com/photo-1500534623283-312aade485b7", "price": 16999 }
+  
+  ],
+
+
+  "DicountGetUpTO70PercentData" : [
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1594843665794-446ce915d840?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Power Bank",
+    "price": 2499,
+    "rating": 4.4
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1620109176813-e91290f6c795?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Leather Wallet",
+    "price": 1999,
+    "rating": 4.6
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1588514912908-8f5891714f8d?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Men Perfume",
+    "price": 1799,
+    "rating": 4.3
+  }
+],
+
+  "Services" : [
+    {
+      "id" : 1,
+      "description1": "Frequently asked questions",
+      "description2": "Updates on safe Shopping in our Stores",
+      "image": "https://plus.unsplash.com/premium_photo-1661284884162-b7f93bafab07?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id" : 2,
+      "description1": "Online Payment Process",
+      "description2": "Updates on safe Shopping in our Stores",
+      "image" : "https://images.unsplash.com/photo-1598285721150-ba05782126c3?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id" : 3,
+      "description1": "Home Delivery Options",
+      "description2": "Updates on safe Shopping in our Stores",
+      "image" : "https://images.unsplash.com/photo-1646143542229-8f8b9ad26747?q=80&w=1333&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    }
+  ]
+
+
+
+}
